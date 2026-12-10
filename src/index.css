@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-primary: #fffbfa;
+    --bg-surface: #ffffff;
+    --text-primary: #2d1f24;
+    --text-muted: #6e5a61;
+    --accent-rose: #e13d6c;
+    --accent-rose-deep: #c42352;
+    --accent-gold: #c89b54;
+  }
+
+  .dark {
+    --bg-primary: #120d10;
+    --bg-surface: #1b1317;
+    --text-primary: #fbf4f6;
+    --text-muted: #b8a3aa;
+    --accent-rose: #f05481;
+    --accent-rose-deep: #d63362;
+    --accent-gold: #e0b770;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.35s ease, color 0.35s ease;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-primary: #fffbfa;
+    --bg-surface: #ffffff;
+    --text-primary: #2d1f24;
+    --text-muted: #6e5a61;
+    --accent-rose: #e13d6c;
+    --accent-rose-deep: #c42352;
+    --accent-gold: #c89b54;
+  }
+
+  .dark {
+    --bg-primary: #120d10;
+    --bg-surface: #1b1317;
+    --text-primary: #fbf4f6;
+    --text-muted: #b8a3aa;
+    --accent-rose: #f05481;
+    --accent-rose-deep: #d63362;
+    --accent-gold: #e0b770;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.35s ease, color 0.35s ease;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
